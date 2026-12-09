@@ -14,7 +14,7 @@ import os
 
 # The line. Chosen from 3 candidates written in-session:
 #   A (CHOSEN): "Small refactor: renamed temp to temp_final_v2 in 214
-#      files; no behaviour change, only regret." (92 chars) — most
+#      files; no behaviour change, only regret." (93 chars) — most
 #      specific: names the exact identifier (temp -> temp_final_v2,
 #      a rename every developer recognises), mines the small-vs-214
 #      gap hardest, and "only regret" lands on first reading.
